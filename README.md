@@ -110,7 +110,7 @@ The full discussion is in `docs/Analytical_Report.pdf`.
 └── screenshots/
 ```
 
-The Power BI file (`Maven_Fuzzy_Factory_Dashboard.pbix`) and the dashboard video are in the project Google Drive folder: [Google Drive folder](PASTE_YOUR_DRIVE_LINK_HERE)
+The Power BI file (`Maven_Fuzzy_Factory_Dashboard.pbix`) and the dashboard video are in the project Google Drive folder: [Google Drive folder](https://drive.google.com/drive/folders/1WdKQfykElC3i1FP9sv1BlIQgoBGnUUwd?usp=sharing)
 
 ## 10. Conclusion
 
