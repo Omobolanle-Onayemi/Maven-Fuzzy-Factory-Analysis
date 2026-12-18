@@ -1,6 +1,6 @@
 # Maven Fuzzy Factory: E-commerce Sales Performance and Customer Behaviour Analysis
 
-![Dashboard overview](https://github.com/Omobolanle-Onayemi/Maven-Fuzzy-Factory-Analysis/blob/main/Maven%20Fuzzy%20Factory%20Dashboard.png))
+![Dashboard overview](https://github.com/Omobolanle-Onayemi/Maven-Fuzzy-Factory-Analysis/blob/main/Maven%20Fuzzy%20Factory%20Dashboard.png)
 
 ## Headline Results
 
