@@ -103,11 +103,11 @@ The full discussion is in `docs/Analytical_Report.pdf`.
 ```
 ├── README.md
 ├── scripts/
-│   └── maven_sql_analysis.sql
+│   └── Maven Fuzzy .sql
 ├── docs/
-│   ├── Analytical_Report.pdf
-│   └── Data_Cleaning_Log.pdf
-└── screenshots/
+│   ├── Analytical Report.pdf
+│   └── Data Cleaning Transformation Log.pdf
+└── Dashboard screenshots/
 ```
 
 The Power BI file (`Maven_Fuzzy_Factory_Dashboard.pbix`) and the dashboard video are in the project Google Drive folder: [Google Drive folder](https://drive.google.com/drive/folders/1WdKQfykElC3i1FP9sv1BlIQgoBGnUUwd?usp=sharing)
